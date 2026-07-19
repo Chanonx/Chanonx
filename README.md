@@ -7,7 +7,6 @@ Programmer
 
 * 🌍  I'm based in Thailand
 * ✉️  You can contact me at [kenbabaxd@gmail.com](mailto:kenbabaxd@gmail.com)
-* 🚀  I'm currently working on [CoSI](http://https://cosi.bu.ac.th/)
 * 🧠  I'm learning Typescript
 
 ### Skills
