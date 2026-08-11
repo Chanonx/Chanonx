@@ -7,7 +7,7 @@ Programmer
 
 * 🌍  I'm based in Thailand
 * ✉️  You can contact me at [kenbabaxd@gmail.com](mailto:kenbabaxd@gmail.com)
-* 🧠  I'm learning Typescript
+
 
 ### Skills
 
