@@ -62,17 +62,6 @@ kenny@chanonx:~$ git log --stats
   <img src="https://streak-stats.demolab.com/?user=Chanonx&hide_border=true&background=0d1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" />
 </div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chanonx&bg_color=0d1117&color=39FF14&line=39FF14&point=ffffff&area=true&area_color=39FF14&hide_border=true" width="100%" />
-
-```text
-kenny@chanonx:~$ ./snake --eat contributions
-```
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake.svg" />
-</picture>
-
 ```text
 kenny@chanonx:~$ cat contact.txt
 ```
