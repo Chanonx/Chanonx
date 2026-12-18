@@ -63,6 +63,15 @@ kenny@chanonx:~$ git log --stats
 </div>
 
 ```text
+kenny@chanonx:~$ ./snake --eat contributions
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake.svg" />
+</picture>
+
+```text
 kenny@chanonx:~$ cat contact.txt
 ```
 
