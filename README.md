@@ -1,73 +1,88 @@
-<!-- ===== HEADER ===== -->
-<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=header&reversal=false&color=0:b579da,100:79da7f" width="100%"/>
-
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=36&color=79A500&center=true&vCenter=true&width=700&height=60&duration=3000&lines=Hi,+I'm+Chanon!;Backend+Developer;CS+Student+@+Bangkok+University;Roblox+Game+Developer" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=%24+ssh+kenny%40chanonx;Connecting...;Access+granted.+Welcome." alt="typing" />
 </div>
 
-<!-- ===== ABOUT ===== -->
-## 💻 Programmer
+```text
+ ██████╗██╗  ██╗ █████╗ ███╗   ██╗ ██████╗ ███╗   ██╗
+██╔════╝██║  ██║██╔══██╗████╗  ██║██╔═══██╗████╗  ██║
+██║     ███████║███████║██╔██╗ ██║██║   ██║██╔██╗ ██║
+██║     ██╔══██║██╔══██║██║╚██╗██║██║   ██║██║╚██╗██║
+╚██████╗██║  ██║██║  ██║██║ ╚████║╚██████╔╝██║ ╚████║
+ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═══╝
+        >> backend developer // game dev // TH <<
+```
 
-- 🇹🇭 Based in Thailand
-- ⚙️ Backend-focused developer — Next.js, Supabase, APIs
-- 🎮 Making Roblox games (Floppa Pirate, Weak Piece)
-- 📫 Contact: **kenbabaxd@gmail.com**
+```text
+kenny@chanonx:~$ neofetch
+        .--.            kenny@chanonx
+       |o_o |           -------------------------------------
+       |:_/ |           OS       : Bangkok University / CS, Year 3
+      //   \ \          Host     : Thailand
+     (|     | )         Kernel   : Backend Developer
+    /'\_   _/`\         Uptime   : 5+ years of coding
+    \___)=(___/         Packages : Python, Java, Lua, JS, TS, SQL
+                        Shell    : Next.js + Supabase
+                        DE       : Roblox Studio
+                        Cloud    : AWS, Google Cloud
+                        Editor   : VS Code
+                        Camp     : Young Webmaster Camp #21
+```
 
-<!-- ===== SKILLS ===== -->
-## 🛠️ Skills
+```text
+kenny@chanonx:~$ tree ~/projects
+~/projects
+├── starpi/             # job board platform — I own the API layer
+├── whatwillweeat/      # Next.js + Supabase, group food bidding app
+├── floppa-pirate-2/    # Roblox, One Piece-inspired (in progress)
+└── anime-rng-sim/      # Roblox, Lua + DataStore
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,lua,js,ts,c,html,css,bootstrap,nodejs,nextjs,supabase,mongodb,mysql,aws,gcp,linux,vscode,arduino,pr&perline=10" />
-  </a>
-</p>
+kenny@chanonx:~$ cat achievements.log
+[OK] Built Roblox games for YouTubers — Floppa Pirate, Weak Piece
+[OK] Peak 4,000+ concurrent players
+[OK] Intern @ Garena (game design / dev)
+[OK] Backend dev @ CoSI, Bangkok University
+```
 
-<!-- ===== STATS ===== -->
-## 📊 GitHub Stats
+```text
+kenny@chanonx:~$ ls ~/stack
+```
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,java,lua,js,ts,c,html,css,nodejs,nextjs,supabase,mongodb,mysql,aws,gcp,linux,git,vscode,arduino,pr&perline=10" />
+</a>
+
+```text
+kenny@chanonx:~$ git log --stats
+```
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Chanonx&show_icons=true&theme=merko&border_color=599200" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=Chanonx&theme=merko&layout=compact&border_color=599200&langs_count=6" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chanonx&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Chanonx&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=Chanonx&theme=merko&border=599200" />
+  <img src="https://streak-stats.demolab.com/?user=Chanonx&hide_border=true&background=0d1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" />
 </div>
 
-<!-- ===== TROPHIES ===== -->
-## 🏆 Trophies
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chanonx&bg_color=0d1117&color=39FF14&line=39FF14&point=ffffff&area=true&area_color=39FF14&hide_border=true" width="100%" />
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Chanonx&theme=matrix&no-bg=true&no-frame=true&row=1&column=6" />
-</div>
+```text
+kenny@chanonx:~$ ./snake --eat contributions
+```
 
-<!-- ===== ACTIVITY GRAPH ===== -->
-## 📈 Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake.svg" />
+</picture>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chanonx&theme=react-dark&hide_border=true&color=00d668&line=00d668&point=8b007e" width="100%"/>
+```text
+kenny@chanonx:~$ cat contact.txt
+```
 
-<!-- ===== SNAKE (needs .github/workflows/snake.yml) ===== -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/Chanonx/Chanonx/output/github-snake.svg" />
-  </picture>
-</div>
+<a href="mailto:kenbabaxd@gmail.com"><img src="https://img.shields.io/badge/%3E_email-0d1117?style=for-the-badge&logo=gmail&logoColor=39FF14" /></a>
+<a href="https://discord.com/users/chanons"><img src="https://img.shields.io/badge/%3E_discord-0d1117?style=for-the-badge&logo=discord&logoColor=39FF14" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/%3E_linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=39FF14" /></a>
+<img src="https://komarev.com/ghpvc/?username=Chanonx&label=visitors&color=0d1117&style=for-the-badge" />
 
-<!-- ===== SOCIALS ===== -->
-## 🌐 Socials
-
-<p align="left">
-  <a href="https://discord.com/users/chanons"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://github.com/Chanonx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
-<!-- ===== BADGES ===== -->
-<div align="center">
-  <img src="https://img.shields.io/github/followers/Chanonx?color=23960c&labelColor=188207&style=for-the-badge&logo=github&label=Followers" />
-  <img src="https://komarev.com/ghpvc/?username=Chanonx&color=0E9C47&style=for-the-badge" />
-</div>
-
-<!-- ===== FOOTER ===== -->
-<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=footer&reversal=false&color=0:b579da,100:79da7f" width="100%"/>
+```text
+kenny@chanonx:~$ exit
+logout. connection to chanonx closed. ▌
+```
